@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" role="img" aria-labelledby="title"><title id="title">陈君瑞批信读字练习，当代字形与版面示意</title>
+<defs><pattern id="r" width="28" height="22" patternUnits="userSpaceOnUse"><path d="M27 0V22" stroke="#a64a42" opacity=".18"/></pattern></defs>
+<rect width="760" height="430" fill="#d8cdb6"/><path d="M169 43L598 35L609 386L179 393Z" fill="#e6d2bf" stroke="#958976"/>
+<path d="M194 67L573 62L578 359L202 365Z" fill="url(#r)" stroke="#a64a42"/>
+<text x="255" y="97" fill="#803f36" font-size="13" font-family="monospace" letter-spacing="3">TYPE STUDY / 1927</text>
+<text x="433" y="305" font-size="192" fill="#2a241f" font-weight="bold" text-anchor="middle" font-family="serif">難</text>
+<g stroke="#40392f" stroke-width="3" stroke-dasharray="8 5 3 4" opacity=".55"><path d="M246 137v132M258 137v161M270 137v122M282 137v147"/></g>
+<text x="60" y="405" font-family="monospace" font-size="13" letter-spacing="2" fill="#544e41">GLYPH / CONTEMPORARY INTERPRETATION</text>
+</svg>

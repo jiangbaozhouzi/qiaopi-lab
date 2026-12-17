@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" role="img" aria-labelledby="title">
+<title id="title">红条封结构练习，现代设计示意图</title>
+<defs>
+  <pattern id="lines" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 0L7 7" stroke="#36261f" opacity=".07" stroke-width=".5"/></pattern>
+</defs>
+<rect width="760" height="430" fill="#d8cdb6"/>
+<path fill="#f4e9d0" stroke="#958976" d="M63 54L691 48L698 363L63 373Z"/>
+<path fill="#c84439" d="M286 52L502 50L507 365L291 368Z"/>
+<path fill="url(#lines)" d="M63 54L691 48L698 363L63 373Z"/>
+<g fill="#2d2820" font-family="serif" font-size="32" letter-spacing="8">
+  <text transform="translate(409 75)" writing-mode="tb" font-size="41">收件人称谓</text>
+  <text transform="translate(584 88)" writing-mode="tb">收件地址</text>
+  <text transform="translate(198 92)" writing-mode="tb" font-size="24">批款与寄批地</text>
+</g>
+<path d="M100 292H261M99 301H238M535 294H665M535 303H631" stroke="#a3937b"/>
+<g transform="translate(128 252) rotate(-8)" stroke="#9a352d" fill="none"><circle r="41" stroke-width="4"/><circle r="35"/><path d="M-33-10H33M-33 12H33"/><text y="5" text-anchor="middle" fill="#9a352d" stroke="none" font-family="monospace" font-weight="bold" font-size="15">LAB</text></g>
+<path d="M62 55l629-6M64 372l633-10" fill="none" stroke="#625748" stroke-width="1"/>
+<text x="60" y="405" font-family="monospace" font-size="13" letter-spacing="2" fill="#544e41">RED-STRIPE ENVELOPE / DESIGN STUDY</text>
+</svg>
